@@ -1,0 +1,3 @@
+# asgn13 sandbox — local practice only
+
+Both exercises are complete runnable examples; change, predict and run them using the assignment instructions. No database, Composer or API key is needed. Use your normal MAMP/XAMPP Apache document root: `http://localhost:55000/web250/asgn13_sandbox/01_first_api/index.php` and `.../02_salamander_api/index.php`. Substitute your actual port. The synthetic fixtures have intentionally fake IDs and credits, and no live image is loaded in fixture mode. Only change `$live` to `true` for a small live test; then set it back to `false`. Do not upload these folders to the webhost or submit them. Keep them as personal examples.
