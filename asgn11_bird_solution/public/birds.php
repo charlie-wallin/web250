@@ -5,10 +5,12 @@ $birds = Bird::find_all();
 ?>
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <title>Bird Directory</title>
 </head>
+
 <body>
     <h1>Bird Directory</h1>
 
@@ -38,21 +40,23 @@ $birds = Bird::find_all();
                 </tr>
             </thead>
             <tbody>
-            <?php foreach ($birds as $bird): ?>
-                <tr>
-                    <td><?= h($bird->common_name) ?></td>
-                    <td><?= h($bird->scientific_name) ?></td>
-                    <td><?= h($bird->primary_habitat) ?></td>
-                    <td><?= h($bird->seasonal_status) ?></td>
-                    <td><a href="bird.php?id=<?= u((string) $bird->id) ?>">View</a></td>
-                    <?php if (is_logged_in()): ?>
-                        <td><a href="bird_edit.php?id=<?= u((string) $bird->id) ?>">Update</a></td>
-                        <td><a href="bird_delete.php?id=<?= u((string) $bird->id) ?>">Delete</a></td>
-                    <?php endif; ?>
-                </tr>
-            <?php endforeach; ?>
+                <?php foreach ($birds as $bird): ?>
+                    <tr>
+
+                        <td><?= h($bird->common_name) ?></td>
+                        <td><?= h($bird->scientific_name) ?></td>
+                        <td><?= h($bird->primary_habitat) ?></td>
+                        <td><?= h($bird->seasonal_status) ?></td>
+                        <td><a href="bird.php?id=<?= u((string) $bird->id) ?>">View</a></td>
+                        <?php if (is_logged_in()): ?>
+                            <td><a href="bird_edit.php?id=<?= u((string) $bird->id) ?>">Update</a></td>
+                            <td><a href="bird_delete.php?id=<?= u((string) $bird->id) ?>">Delete</a></td>
+                        <?php endif; ?>
+                    </tr>
+                <?php endforeach; ?>
             </tbody>
         </table>
     <?php endif; ?>
 </body>
+
 </html>

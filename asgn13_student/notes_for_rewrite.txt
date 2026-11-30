@@ -1,0 +1,6 @@
+I'm working on asgn13_student now. How should I answer the following? *[dev-users-login][/Applications/MAMP/htdocs/web250/asgn13_student]$ composer install                                                z4h recovery mode
+No composer.json in current directory, do you want to use the one at /Applications/MAMP/htdocs/web250? [y,n]?
+cp ../asgn12_bird_solution/composer.json .
+cp ../asgn12_bird_solution/composer.lock .
+
+~~~~

@@ -30,10 +30,12 @@ if (is_post()) {
 ?>
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <title>Log In</title>
 </head>
+
 <body>
     <h1>Log In</h1>
 
@@ -54,4 +56,5 @@ if (is_post()) {
     <p><a href="signup.php">Create an account</a></p>
     <p><a href="index.php">Home</a></p>
 </body>
+
 </html>
